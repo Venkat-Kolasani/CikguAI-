@@ -9,7 +9,7 @@ import { useNavigate, useLocation } from 'react-router-dom';
 const menuItems = [
     { icon: LayoutDashboard, label: 'Dashboard', path: '/' },
     { icon: MessageSquare, label: 'Ask CikguAI', path: '/chat' },
-    { icon: Phone, label: 'Live Calls', path: '/calls', badge: 'LIVE' },
+    { icon: Phone, label: 'Try CikguAI', path: '/calls' },
     { icon: History, label: 'Call History', path: '/history' },
     { icon: BarChart3, label: 'Analytics', path: '/analytics' },
     { icon: BookOpen, label: 'Content Library', path: '/content' },

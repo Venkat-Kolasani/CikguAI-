@@ -1,0 +1,4 @@
+# Only ignore these for Cloud Build
+node_modules/
+dist/
+.git/

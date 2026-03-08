@@ -1,0 +1,5 @@
+# Only ignore these specific items for Cloud Build
+node_modules/
+.env
+.git/
+.gitignore
